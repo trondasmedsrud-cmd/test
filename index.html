@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aker-selskaper</title>
+<style>
+  :root {
+    --bg: #ffffff;
+    --fg: #1a1a1a;
+    --muted: #6b6b6b;
+    --border: #e5e5e5;
+    --accent: #c8102e;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #121212;
+      --fg: #f0f0f0;
+      --muted: #a0a0a0;
+      --border: #2a2a2a;
+      --accent: #ff5468;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    background: var(--bg);
+    color: var(--fg);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 2.5rem 1.25rem 4rem;
+    line-height: 1.5;
+  }
+  h1 {
+    font-size: 1.6rem;
+    margin-bottom: 0.25rem;
+  }
+  p.sub {
+    color: var(--muted);
+    margin-top: 0;
+    margin-bottom: 2rem;
+    font-size: 0.95rem;
+  }
+  h2 {
+    font-size: 1.05rem;
+    margin-top: 2rem;
+    margin-bottom: 0.75rem;
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 0.4rem;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.95rem;
+  }
+  th, td {
+    text-align: left;
+    padding: 0.5rem 0.5rem;
+    border-bottom: 1px solid var(--border);
+  }
+  th {
+    color: var(--muted);
+    font-weight: 600;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  td.ownership {
+    text-align: right;
+    font-variant-numeric: tabular-nums;
+    color: var(--accent);
+    font-weight: 600;
+  }
+  footer {
+    margin-top: 2.5rem;
+    font-size: 0.8rem;
+    color: var(--muted);
+  }
+  footer a { color: var(--muted); }
+</style>
+</head>
+<body>
+  <h1>Aker-selskaper</h1>
+  <p class="sub">Nåværende porteføljeselskaper i Aker ASA, per august 2026.</p>
+
+  <h2>Børsnoterte selskaper</h2>
+  <table>
+    <thead>
+      <tr><th>Selskap</th><th>Kategori</th><th>Eierandel</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Aker BP</td><td>Olje og gass</td><td class="ownership">21,2 %</td></tr>
+      <tr><td>Aker Solutions</td><td>Energitjenester</td><td class="ownership">39,4 %</td></tr>
+      <tr><td>Solstad Offshore</td><td>Energitjenester</td><td class="ownership">32,9 %</td></tr>
+      <tr><td>Solstad Maritime</td><td>Energitjenester</td><td class="ownership">51,8 %</td></tr>
+      <tr><td>Aker BioMarine</td><td>Ernæring</td><td class="ownership">77,7 %</td></tr>
+      <tr><td>Akastor</td><td>Energitjenester</td><td class="ownership">36,7 %</td></tr>
+      <tr><td>Public Property Invest (PPI)</td><td>Eiendom</td><td class="ownership">24,58 %</td></tr>
+      <tr><td>Samhällsbyggnadsbolaget (SBB)</td><td>Eiendom</td><td class="ownership">8,63 %</td></tr>
+      <tr><td>Sveafastigheter</td><td>Eiendom</td><td class="ownership">7,5 %</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Unoterte selskaper</h2>
+  <table>
+    <thead>
+      <tr><th>Selskap</th><th>Kategori</th><th>Eierandel</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Cognite</td><td>Industriell digitalisering og AI</td><td class="ownership">50,5 %</td></tr>
+      <tr><td>Aize</td><td>Digital tvilling-programvare</td><td class="ownership">68 %</td></tr>
+      <tr><td>Nscale</td><td>Industriell digitalisering og AI</td><td class="ownership">9,29 %</td></tr>
+      <tr><td>Aker Property Group</td><td>Eiendom</td><td class="ownership">100 %</td></tr>
+      <tr><td>Aker Qrill Company</td><td>Krillfangst</td><td class="ownership">40 %</td></tr>
+      <tr><td>Mainstream</td><td>Fornybar energi</td><td class="ownership">58 %</td></tr>
+      <tr><td>Seetee</td><td>Bitcoin/fintech</td><td class="ownership">90 %</td></tr>
+      <tr><td>SLB Capturi</td><td>Karbonfangst</td><td class="ownership">20 %</td></tr>
+    </tbody>
+  </table>
+
+  <footer>
+    Kilde: <a href="https://www.akerasa.com/investments" target="_blank" rel="noopener">akerasa.com/investments</a>.
+    Merk: salget av Cognite til Schneider Electric var under gjennomføring per juni 2026.
+  </footer>
+</body>
+</html>
